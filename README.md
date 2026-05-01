@@ -2,14 +2,14 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-A portable **agent skill** + standalone Python helper for the
+An **agent skill** + standalone Python helper for the
 [iKuai](https://www.ikuai8.com/) router private API
 (`/Action/login` + `/Action/call`).
 
-Drop-in compatible with any skill-style runtime that loads a `SKILL.md`
-manifest (Claude skills, Hermes Agent, custom LLM tool layers, etc.). The
-helper at `helpers/ikuai.py` is plain Python with no runtime dependencies
-beyond `pyikuai` — use it directly from any script, notebook, or service.
+`SKILL.md` follows the standard skill manifest convention, so any
+skill-loading runtime picks it up. The helper at `helpers/ikuai.py` is
+plain Python (only depends on `pyikuai`) and can also be imported directly
+from any script, notebook, or service.
 
 Verified live against **iKuai 3.7.8 (IK-M50)**.
 

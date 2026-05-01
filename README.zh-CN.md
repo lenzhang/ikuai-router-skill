@@ -3,11 +3,11 @@
 [English](README.md) · [中文](README.zh-CN.md)
 
 [爱快（iKuai）](https://www.ikuai8.com/) 路由器私有 API
-（`/Action/login` + `/Action/call`）的**通用 Agent Skill** + 独立 Python 库。
+（`/Action/login` + `/Action/call`）的 **Agent Skill** + 独立 Python 库。
 
-兼容任何加载 `SKILL.md` 清单的 Skill 运行时（Claude Skills、Hermes Agent、
-自定义 LLM 工具层等）。`helpers/ikuai.py` 是纯 Python，除 `pyikuai` 外无其它
-运行时依赖，可直接在脚本、Notebook 或服务里使用。
+`SKILL.md` 遵循标准的 Skill 清单约定，任何加载 Skill 的运行时都能识别。
+`helpers/ikuai.py` 是纯 Python，只依赖 `pyikuai`，也可以直接在脚本、
+Notebook 或服务里 `import` 使用。
 
 **已在 iKuai 3.7.8（IK-M50）真机上验证。**
 
