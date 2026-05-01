@@ -1,0 +1,904 @@
+[
+  {
+    "func_name": "ac_group",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "ac_net_optimize",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "ac_online_clt",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "FINDS",
+      "KEYWORDS",
+      "FILTER1",
+      "FILTER2",
+      "FILTER3"
+    ]
+  },
+  {
+    "func_name": "ac_server",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "ac_status",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "ac_upgrade",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "FILTER1",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "acl",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "acl_mac",
+    "action": "add",
+    "param_keys": [
+      "mac",
+      "enabled",
+      "time",
+      "week"
+    ]
+  },
+  {
+    "func_name": "acl_mac",
+    "action": "del",
+    "param_keys": [
+      "mac"
+    ]
+  },
+  {
+    "func_name": "acl_mac",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "acl_qq",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "advanced",
+    "action": "show",
+    "param_keys": []
+  },
+  {
+    "func_name": "alg",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "arp",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "basic",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "camera",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "cflow",
+    "action": "show",
+    "param_keys": []
+  },
+  {
+    "func_name": "conn_limit",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "coupon",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "ddns",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "dev_control",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "dhcp_acl_mac",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "dhcp_lease",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "dhcp_server",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "FILTER1",
+      "FILTER2"
+    ]
+  },
+  {
+    "func_name": "dhcp_static",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "dingtalk",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "dnat",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "dns",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "FINDS",
+      "KEYWORDS",
+      "FILTER1",
+      "limit",
+      "ORDER_BY"
+    ]
+  },
+  {
+    "func_name": "dns_replace",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "domain_blacklist",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "domain_group",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "dprotos",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "homepage",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "igmp_proxy",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "ik_sysctl",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "ik_web_sdwan",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "method"
+    ]
+  },
+  {
+    "func_name": "ike_client",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "ike_server",
+    "action": "show",
+    "param_keys": []
+  },
+  {
+    "func_name": "ikmessages",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "iksyscheck",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "iperf",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "ipgroup",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "ipsec-vpn",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "lan",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "lb_pcc",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "mac_comment",
+    "action": "add",
+    "param_keys": [
+      "mac",
+      "comment"
+    ]
+  },
+  {
+    "func_name": "mac_comment",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "mac_qos",
+    "action": "show",
+    "param_keys": [
+      "FILTER1",
+      "ORDER_BY",
+      "ORDER",
+      "limit",
+      "FILTER2",
+      "FILTER3"
+    ]
+  },
+  {
+    "func_name": "macgroup",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "monitor_app_flow",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "monitor_iface",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "monitor_lanip",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "monitor_system",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "minute"
+    ]
+  },
+  {
+    "func_name": "nat_ddns",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "nat_rule",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "netmap",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "netsnmp",
+    "action": "show",
+    "param_keys": []
+  },
+  {
+    "func_name": "notice_cycle",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "notice_expires",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "notice_remind",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "notice_temp",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "openvpn-client",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "brief"
+    ]
+  },
+  {
+    "func_name": "ppp_online",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "FILTER1"
+    ]
+  },
+  {
+    "func_name": "ppp_package",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "ppp_passwd",
+    "action": "show",
+    "param_keys": []
+  },
+  {
+    "func_name": "ppp_paylog",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "pppoe_proxy",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "pppoe_server",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "pppuser",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "pptp_client",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "pptp_server",
+    "action": "show",
+    "param_keys": []
+  },
+  {
+    "func_name": "register",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "remote_control",
+    "action": "save",
+    "param_keys": [
+      "id",
+      "open_telnetd",
+      "force_https",
+      "http_port",
+      "https_port",
+      "open_wanweb"
+    ]
+  },
+  {
+    "func_name": "remote_control",
+    "action": "show",
+    "param_keys": []
+  },
+  {
+    "func_name": "rt_collect",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "simple_qos",
+    "action": "show",
+    "param_keys": [
+      "FILTER1",
+      "ORDER_BY",
+      "ORDER",
+      "limit",
+      "FILTER2",
+      "FILTER3"
+    ]
+  },
+  {
+    "func_name": "speedtest",
+    "action": "clean",
+    "param_keys": []
+  },
+  {
+    "func_name": "speedtest",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "speedtest",
+    "action": "stop",
+    "param_keys": []
+  },
+  {
+    "func_name": "static_rt",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "static_rt_table",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "stream_control",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "stream_domain",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "stream_ipport",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "stream_updown",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "syslog-apaction",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "syslog-arp",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "syslog-ddns",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "syslog-dhcpd",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "syslog-notice",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "syslog-pppauth",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "syslog-sysevent",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "syslog-wanpppoe",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "syslog-webadmin",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "ORDER_BY",
+      "ORDER",
+      "limit"
+    ]
+  },
+  {
+    "func_name": "sysstat",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "tcpdump",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "udp_proxy",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "upgrade",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "upnpd",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "upnpd_leases",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "url_black",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "url_keywords",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "url_redirect",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "url_replace",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "vlan",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "wakeup",
+    "action": "show",
+    "param_keys": [
+      "TYPE",
+      "limit",
+      "ORDER_BY",
+      "ORDER"
+    ]
+  },
+  {
+    "func_name": "watchdog",
+    "action": "show",
+    "param_keys": []
+  },
+  {
+    "func_name": "webauth",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "webuser",
+    "action": "show",
+    "param_keys": [
+      "FILTER1"
+    ]
+  },
+  {
+    "func_name": "wireguard",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "wls_black",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  },
+  {
+    "func_name": "wls_mvlan",
+    "action": "show",
+    "param_keys": [
+      "TYPE"
+    ]
+  }
+]
