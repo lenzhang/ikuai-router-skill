@@ -1,16 +1,22 @@
-# ikuai-router — Hermes Agent skill
+# ikuai-router-skill
 
-Programmatic control of an [iKuai](https://www.ikuai8.com/) router (verified on
-iKuai 3.7.8 / IK-M50) via its private `/Action/login` + `/Action/call` API.
+[English](README.md) · [中文](README.zh-CN.md)
 
-This skill is packaged for the [Hermes Agent](https://github.com/NousResearch/hermes)
-runtime, but the helper at `helpers/ikuai.py` is a plain Python module and can
-be used standalone.
+A portable **agent skill** + standalone Python helper for the
+[iKuai](https://www.ikuai8.com/) router private API
+(`/Action/login` + `/Action/call`).
+
+Drop-in compatible with any skill-style runtime that loads a `SKILL.md`
+manifest (Claude skills, Hermes Agent, custom LLM tool layers, etc.). The
+helper at `helpers/ikuai.py` is plain Python with no runtime dependencies
+beyond `pyikuai` — use it directly from any script, notebook, or service.
+
+Verified live against **iKuai 3.7.8 (IK-M50)**.
 
 ## What's covered
 
-105 verified `func_name`s across 14 domains — captured live via Chrome DevTools
-Protocol against a real device:
+105 verified `func_name`s across 14 domains — captured live via Chrome
+DevTools Protocol against a real device:
 
 - **Status / monitor** — sysstat, homepage, iface/lanip/app flow, ARP
 - **Network** — LAN, WAN, VLAN, DNS, IP/MAC/domain groups, DDNS, IGMPv6
@@ -30,26 +36,33 @@ Protocol against a real device:
 A complete `(func_name, action, param_keys)` catalog ships in
 `helpers/funcs.json` (112 entries).
 
+## Layout
+
+```
+ikuai-router-skill/
+├── SKILL.md            # skill manifest (frontmatter + usage doc)
+├── README.md
+├── README.zh-CN.md
+├── LICENSE             # MIT
+├── .env.example
+└── helpers/
+    ├── __init__.py
+    ├── ikuai.py        # Python wrapper (14 domain modules)
+    └── funcs.json      # 112 (func, action, param_keys) entries
+```
+
+Place the folder wherever your runtime expects skills, or just import
+`helpers/ikuai.py` from your own code.
+
 ## Install
 
 ```bash
 pip install pyikuai
 ```
 
-Drop the folder into your Hermes skills dir (or wherever you load skills from):
-
-```
-~/.hermes/skills/ikuai-router/
-├── SKILL.md
-└── helpers/
-    ├── __init__.py
-    ├── ikuai.py
-    └── funcs.json
-```
-
 ## Configure
 
-Copy `.env.example` to `.env` (or set in your shell / Hermes env):
+Copy `.env.example` to `.env` (or set in your shell / runtime env):
 
 ```bash
 IKUAI_BASE_URL=http://192.168.1.1

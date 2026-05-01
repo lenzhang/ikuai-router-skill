@@ -3,9 +3,8 @@ name: ikuai-router
 description: "Manage iKuai router programmatically: status, NAT/port-forward, DHCP, routing, QoS, firewall, VPN, auth, system."
 version: 1.0.0
 metadata:
-  hermes:
-    tags: [router, network, ikuai, china, devops, networking]
-    requires_env: [IKUAI_BASE_URL, IKUAI_USER, IKUAI_PASS]
+  tags: [router, network, ikuai, devops, networking]
+  requires_env: [IKUAI_BASE_URL, IKUAI_USER, IKUAI_PASS]
 ---
 
 # iKuai Router Management
@@ -20,7 +19,7 @@ hand** — it handles auth, pagination, error mapping, and parameter quirks.
 
 ## Setup (one-time)
 
-Add to `~/.hermes/.env`:
+Provide credentials via env vars (`.env` file, shell, or skill-runtime config):
 
 ```bash
 IKUAI_BASE_URL=http://192.168.1.1
@@ -28,10 +27,10 @@ IKUAI_USER=admin
 IKUAI_PASS=<plaintext password>
 ```
 
-Restart with `hermes gateway restart`. Verify:
+Verify:
 
 ```python
-from skills.ikuai_router.helpers.ikuai import IKuai
+from helpers.ikuai import IKuai
 ik = IKuai()                  # reads env, lazy-logs-in
 print(ik.status.sysstat())     # → {verinfo, stream, cputemp}
 ```
@@ -71,15 +70,14 @@ print(ik.status.sysstat())                      # → {verinfo, stream, cputemp}
 
 ## Write patterns (port-forward example)
 
-The agent is in YOLO mode (no per-action approval) — but **briefly state in
-chat what you're about to write before destructive ops** so the user has
-context.
+For destructive ops, briefly state the intended write in chat before
+executing — this gives the user visibility even when running unattended.
 
 ```python
 ik.nat.dnat_add(
-    comment="Hermes API",
+    comment="Web API",
     interface="wan1",
-    lan_addr="192.168.1.131",
+    lan_addr="192.168.1.10",
     lan_port="19119",
     wan_port="19119",
     protocol="tcp",
@@ -97,7 +95,7 @@ ik.call("dhcp_static", "add", {
     "interface": "lan1",
     "ip_addr": "192.168.1.51",
     "mac": "aa:bb:cc:dd:ee:ff",
-    "comment": "Bound by Hermes",
+    "comment": "Static binding",
     "enabled": "yes",
 })
 ```
